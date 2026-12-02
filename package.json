@@ -1,0 +1,14 @@
+{
+  "name": "mgtestphase",
+  "version": "0.1.0",
+  "buildTimestamp": "20261202_1238",
+  "private": true,
+  "description": "Zero-cost, high-refresh-rate manga and webtoon reader platform (test phase)",
+  "packageManager": "pnpm@12.22.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "info": "node -e \"const p = require('./package.json'); console.log(p.name, 'v' + p.version, p.buildTimestamp);\""
+  }
+}
